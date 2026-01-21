@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Env files
+.env
+
+# Project outputs / generated artifacts
+# Evidências são geradas automaticamente e costumam ser grandes
+/evidencias/
+
+# IDE
+.vscode/

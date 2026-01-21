@@ -1,0 +1,2 @@
+selenium>=4.10
+streamlit>=1.30
